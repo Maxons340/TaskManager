@@ -1,0 +1,24 @@
+## Visual Studio / .NET
+.vs/
+bin/
+obj/
+*.user
+*.suo
+*.userprefs
+launchSettings.json.user
+TestResults/
+*.log
+
+## База данных и секреты
+*.db
+*.db-shm
+*.db-wal
+appsettings.Local.json
+secrets.json
+.env
+
+## Отчёты сканеров (хранятся отдельно, см. docs/)
+*.trx
+coverage*/
+.sonarqube/
+.scannerwork/
